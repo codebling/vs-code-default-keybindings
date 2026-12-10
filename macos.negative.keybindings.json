@@ -1,4 +1,4 @@
-// Default Keybindings of Visual Studio Code 1.149.0 for macOS
+// Default Keybindings of Visual Studio Code 1.150.0 for macOS
     
 [
     { "key": "escape escape",         "command": "-workbench.action.exitZenMode",
@@ -1509,8 +1509,6 @@
                                          "when": "chatIsEnabled && hasSpeechProvider && inChatInput && !chatSpeechToTextConfigured && !editorFocus && !notebookEditorFocused && !scopedVoiceChatGettingReady && !speechToTextInProgress || chatIsEnabled && hasSpeechProvider && inlineChatFocused && !chatSpeechToTextConfigured && !editorFocus && !notebookEditorFocused && !scopedVoiceChatGettingReady && !speechToTextInProgress" },
     { "key": "cmd+i",                 "command": "-workbench.action.chat.stopListeningAndSubmit",
                                          "when": "inChatInput && voiceChatInProgress && scopedVoiceChatInProgress == 'editor' || inChatInput && voiceChatInProgress && scopedVoiceChatInProgress == 'inline' || inChatInput && voiceChatInProgress && scopedVoiceChatInProgress == 'quick' || inChatInput && voiceChatInProgress && scopedVoiceChatInProgress == 'view' || inlineChatFocused && voiceChatInProgress && scopedVoiceChatInProgress == 'editor' || inlineChatFocused && voiceChatInProgress && scopedVoiceChatInProgress == 'inline' || inlineChatFocused && voiceChatInProgress && scopedVoiceChatInProgress == 'quick' || inlineChatFocused && voiceChatInProgress && scopedVoiceChatInProgress == 'view'" },
-    { "key": "shift+alt+cmd+m",       "command": "-workbench.action.chat.toggleAgentsMode",
-                                         "when": "chatAgentsModeActive || chatCanEnterAgentsMode && chatIsEnabled" },
     { "key": "alt+cmd+c",             "command": "-workbench.action.chat.toggleFindCaseSensitive",
                                          "when": "chatFindWidgetVisible" },
     { "key": "alt+cmd+r",             "command": "-workbench.action.chat.toggleFindRegex",
@@ -2182,7 +2180,7 @@
     { "key": "enter",                 "command": "-renameFile",
                                          "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus" },
     { "key": "escape",                "command": "-workbench.action.closeModalEditor",
-                                         "when": "editorPartModal && !editorFocus && !listFocus" },
+                                         "when": "editorPartModal && !editorFocus && !inQuickInput && !listFocus" },
     { "key": "f5",                    "command": "-workbench.action.debug.continue",
                                          "when": "debugState == 'stopped'" },
     { "key": "f11",                   "command": "-workbench.action.debug.stepInto",
@@ -2193,6 +2191,10 @@
                                          "when": "editorPartModal && editorPartModalNavigation" },
     { "key": "escape",                "command": "-imageCarousel.cancelMarkUp",
                                          "when": "imageCarouselMarkingUp" },
+    { "key": "escape",                "command": "-modelRouterForm.keepChanges",
+                                         "when": "modelRouterFormChanged" },
+    { "key": "escape",                "command": "-sessions.workspaceEditor.hideColors",
+                                         "when": "sessionWorkspaceEditorColorsVisible" },
     { "key": "shift+escape",          "command": "-closeReferenceSearch",
                                          "when": "editorTextFocus && referenceSearchVisible && !config.editor.stablePeek || referenceSearchVisible && !config.editor.stablePeek && !inputFocus" },
     { "key": "escape",                "command": "-closeReferenceSearch",

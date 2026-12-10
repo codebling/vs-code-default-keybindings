@@ -1,4 +1,4 @@
-// Default Keybindings of Visual Studio Code 1.149.0 for Windows
+// Default Keybindings of Visual Studio Code 1.150.0 for Windows
   
 [
   { "key": "escape escape",         "command": "-workbench.action.exitZenMode",
@@ -154,8 +154,6 @@
                                        "when": "chatCursorAtTop && inChatInput && !quickChatHasFocus" },
   { "key": "ctrl+up",               "command": "-chat.action.focus",
                                        "when": "inChatInput && isLinux && !quickChatHasFocus || inChatInput && isWindows && !quickChatHasFocus" },
-  { "key": "escape",                "command": "-chat.models.action.clearSearchResults",
-                                       "when": "inModelsEditor && inModelsSearch" },
   { "key": "shift+escape",          "command": "-closeBreakpointWidget",
                                        "when": "breakpointWidgetVisible && textInputFocus" },
   { "key": "escape",                "command": "-closeBreakpointWidget",
@@ -1363,8 +1361,6 @@
                                        "when": "chatIsEnabled && hasSpeechProvider && inChatInput && !chatSpeechToTextConfigured && !editorFocus && !notebookEditorFocused && !scopedVoiceChatGettingReady && !speechToTextInProgress || chatIsEnabled && hasSpeechProvider && inlineChatFocused && !chatSpeechToTextConfigured && !editorFocus && !notebookEditorFocused && !scopedVoiceChatGettingReady && !speechToTextInProgress" },
   { "key": "ctrl+i",                "command": "-workbench.action.chat.stopListeningAndSubmit",
                                        "when": "inChatInput && voiceChatInProgress && scopedVoiceChatInProgress == 'editor' || inChatInput && voiceChatInProgress && scopedVoiceChatInProgress == 'inline' || inChatInput && voiceChatInProgress && scopedVoiceChatInProgress == 'quick' || inChatInput && voiceChatInProgress && scopedVoiceChatInProgress == 'view' || inlineChatFocused && voiceChatInProgress && scopedVoiceChatInProgress == 'editor' || inlineChatFocused && voiceChatInProgress && scopedVoiceChatInProgress == 'inline' || inlineChatFocused && voiceChatInProgress && scopedVoiceChatInProgress == 'quick' || inlineChatFocused && voiceChatInProgress && scopedVoiceChatInProgress == 'view'" },
-  { "key": "ctrl+shift+alt+m",      "command": "-workbench.action.chat.toggleAgentsMode",
-                                       "when": "chatAgentsModeActive || chatCanEnterAgentsMode && chatIsEnabled" },
   { "key": "alt+c",                 "command": "-workbench.action.chat.toggleFindCaseSensitive",
                                        "when": "chatFindWidgetVisible" },
   { "key": "alt+r",                 "command": "-workbench.action.chat.toggleFindRegex",
@@ -2006,7 +2002,7 @@
   { "key": "f2",                    "command": "-renameFile",
                                        "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus" },
   { "key": "escape",                "command": "-workbench.action.closeModalEditor",
-                                       "when": "editorPartModal && !editorFocus && !listFocus" },
+                                       "when": "editorPartModal && !editorFocus && !inQuickInput && !listFocus" },
   { "key": "f5",                    "command": "-workbench.action.debug.continue",
                                        "when": "debugState == 'stopped'" },
   { "key": "f11",                   "command": "-workbench.action.debug.stepInto",
@@ -2017,6 +2013,10 @@
                                        "when": "editorPartModal && editorPartModalNavigation" },
   { "key": "escape",                "command": "-imageCarousel.cancelMarkUp",
                                        "when": "imageCarouselMarkingUp" },
+  { "key": "escape",                "command": "-modelRouterForm.keepChanges",
+                                       "when": "modelRouterFormChanged" },
+  { "key": "escape",                "command": "-sessions.workspaceEditor.hideColors",
+                                       "when": "sessionWorkspaceEditorColorsVisible" },
   { "key": "shift+escape",          "command": "-closeReferenceSearch",
                                        "when": "editorTextFocus && referenceSearchVisible && !config.editor.stablePeek || referenceSearchVisible && !config.editor.stablePeek && !inputFocus" },
   { "key": "escape",                "command": "-closeReferenceSearch",
